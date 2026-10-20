@@ -3,6 +3,13 @@
 All notable changes to Mod Pen, in reverse chronological order. Format
 follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-10-20 — JoWo #6 section fix
+
+### Fixed
+
+- `Sections/ModPen-Section-Flare-JoWo_6_ascii.stl`: fixed a defect in
+  the flared grip section for the JoWo #6 nib unit.
+
 ## 2026-10-14 — JoWo #6 section
 
 ### Added
