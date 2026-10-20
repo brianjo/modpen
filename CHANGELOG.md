@@ -7,8 +7,10 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
-- `Sections/ModPen-Section-Flare-JoWo_6_ascii.stl`: fixed a defect in
-  the flared grip section for the JoWo #6 nib unit.
+- `Sections/ModPen-Section-Flare-JoWo_6_ascii.stl`: raised the
+  threads in the flared grip section so the JoWo #6 nib unit catches
+  when screwed into the section (previously the threads sat too low
+  for the nib to catch).
 
 ## 2026-10-14 — JoWo #6 section
 
